@@ -3,3 +3,4 @@
 /* v1.3: preservar enquadramento das fotografias e responsividade */
 .hero-img{height:auto;max-height:none;object-fit:contain;object-position:center top;background:transparent}
 @media(max-width:760px){.hero-img{max-height:none;width:min(400px,100%)}}
+.bio-photo,.hero-img{object-fit:contain;max-width:100%;height:auto}.card{min-width:0;overflow-wrap:anywhere}.table-wrap{overflow-x:auto}.nav a:focus-visible,button:focus-visible{outline:3px solid #79644f;outline-offset:3px}
