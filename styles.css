@@ -38,3 +38,13 @@ p{margin-bottom:1.15em}.card p,.path-card p,.hero p,.lead,.prose p{font-size:1.1
 
 .nav a{font-size:17px}
 @media(max-width:760px){.article-reading{width:calc(100% - 24px);padding:22px 16px}.article-reading h1{font-size:30px}.article-reading .editorial-cover{height:auto;max-height:280px;object-fit:contain}.nav a{font-size:18px}}
+
+/* 3.5: fotografias sem molduras vazias; proporções por contexto */
+.article-reading .editorial-cover{display:block;width:auto;max-width:100%;height:auto;max-height:none;aspect-ratio:auto;object-fit:initial;background:transparent;margin:24px auto;border-radius:16px}
+.article-reading .editorial-cover[src*="familia-"]{width:min(100%,560px);height:auto}
+.article-reading p:not(.reading-meta):not(.eyebrow),.article-reading li{font-size:20px;line-height:1.7;max-width:76ch}
+.article-reading h2{font-size:24px;line-height:1.35}
+.banner-photo{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;object-position:center 35%;background:transparent}
+.card .editorial-cover,.path-card .editorial-cover,.category-gallery .editorial-cover{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;object-position:center 35%}
+img.product-img{width:100%;height:auto;aspect-ratio:1/1;object-fit:contain;background:transparent}
+@media(max-width:760px){.article-reading .editorial-cover{max-height:none;width:auto;max-width:100%;height:auto}.article-reading .editorial-cover[src*="familia-"]{width:100%}.banner-photo{height:auto}}

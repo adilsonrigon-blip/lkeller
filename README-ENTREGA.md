@@ -1,3 +1,4 @@
-# LKeller 3.4 — leitura sem controles técnicos
-Base: ZIP v3.3. Removidos controles A− / A / A+, eventos e preferência de leitura antiga; texto padrão 20px (1.25rem), zoom nativo preservado. Imagens, dados locais e demais funcionalidades preservados no código. Supabase não conectado.
-Testes: sintaxe e 4/4 suítes Node aprovadas; 27 rotas gerais e 40 rotas de artigos simuladas; 17 imagens idênticas. Homologação visual não concluída.
+# LKeller 3.5
+Correção das molduras de imagens: capas de artigos seguem a proporção natural, sem faixas laterais; imagens quadradas centralizadas com largura máxima de 560px, sem quadro artificial. Banners e cartões usam 4:3; produtos usam 1:1. Texto dos artigos 20px. Sem controles de fonte. Imagens originais preservadas. Não foram criadas novas fotografias panorâmicas; isso evita cortes de rostos ou deformação. Supabase não alterado. Testes Node executados; homologação visual necessária.
+
+Resultados: 4/4 testes Node; 40 artigos e 27 rotas simuladas; 17 imagens idênticas. Chromium bloqueado com ERR_BLOCKED_BY_ADMINISTRATOR.
