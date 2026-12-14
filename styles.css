@@ -48,3 +48,6 @@ p{margin-bottom:1.15em}.card p,.path-card p,.hero p,.lead,.prose p{font-size:1.1
 .card .editorial-cover,.path-card .editorial-cover,.category-gallery .editorial-cover{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;object-position:center 35%}
 img.product-img{width:100%;height:auto;aspect-ratio:1/1;object-fit:contain;background:transparent}
 @media(max-width:760px){.article-reading .editorial-cover{max-height:none;width:auto;max-width:100%;height:auto}.article-reading .editorial-cover[src*="familia-"]{width:100%}.banner-photo{height:auto}}
+
+/* 3.6: capas panorâmicas nativas, sem molduras */
+.article-reading .editorial-cover,.article-reading .editorial-cover[src*="familia-"]{display:block;width:100%;max-width:100%;height:auto;max-height:none;aspect-ratio:16/9;object-fit:cover;object-position:center;background:transparent;margin:20px 0 24px;border-radius:16px}
