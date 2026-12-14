@@ -1,3 +1,3 @@
-# LKeller 3.2 — candidata para homologação
-Base: ZIP 3.1. Tipografia geral 18px, artigos 20px (18–26px ajustáveis), menu 17px/18px recolhido, contraste reforçado, espaçamento e foco. Preferência de leitura armazenada separadamente. Paleta quente preservada, tons de texto e botões escurecidos. Nunito Sans se instalada, com fontes de sistema como alternativa; não há fonte externa.
-Testes: node --check app.js; node --test tests/*.test.cjs (4 aprovados); 27 rotas simuladas; 17 imagens idênticas à base. Chromium: ERR_BLOCKED_BY_ADMINISTRATOR, homologação visual e fluxos reais pendentes. Sem integração Supabase ativa; não houve deploy.
+# LKeller 3.4 — leitura sem controles técnicos
+Base: ZIP v3.3. Removidos controles A− / A / A+, eventos e preferência de leitura antiga; texto padrão 20px (1.25rem), zoom nativo preservado. Imagens, dados locais e demais funcionalidades preservados no código. Supabase não conectado.
+Testes: sintaxe e 4/4 suítes Node aprovadas; 27 rotas gerais e 40 rotas de artigos simuladas; 17 imagens idênticas. Homologação visual não concluída.
